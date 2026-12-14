@@ -44,3 +44,6 @@ python3 app.py
 - **Tavily for Reddit:** replaced the originally planned direct Reddit API access.
 - **No guessed ticket prices:** missing Ticketmaster prices are displayed as "Price Unavailable", with the source link.
 
+## Documentation
+- [Project Slides](docs/Waypoint-Slides.pdf)
+- [Project Report & Development Journal](docs/Waypoint-Project-Report.pdf)
