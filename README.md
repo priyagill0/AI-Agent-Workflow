@@ -35,8 +35,8 @@ Then run the app and open http://localhost:5001.
 python3 app.py
 ```
 
-## How It Works
-![Architecture Diagram](./docs/diagram.jpg)
+## Architecture Diagram
+![Architecture Diagram](./docs/architecture-diagram.png)
 
  
 ## Engineering Decisions
